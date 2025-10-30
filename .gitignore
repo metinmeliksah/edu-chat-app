@@ -1,0 +1,53 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# OS generated
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# App data
+App_Data/
+
+# User-specific files
+*settings.user
+
+# User profile data used by the app
+**/username.txt
+
+# Ignore generated assembly attributes
+**/obj/**/AssemblyAttributes.cs
+
+# Ignore Resharper files
+_ReSharper*
+*.DotSettings.user
+
+# Ignore publish folder
+publish/
+
+# Other
+*.cache
+*.pdb
+*.zip
+*.rar
